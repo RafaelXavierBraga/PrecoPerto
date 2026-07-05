@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#1a1a2e</color>
+    <color name="bg_primary">#FFFFFF</color>
+    <color name="bg_secondary">#F6F7F9</color>
+    <color name="bg_tertiary">#F0F1F4</color>
+    <color name="blue_light">#E6F1FB</color>
+    <color name="blue_primary">#185FA5</color>
+    <color name="blue_text">#0C447C</color>
+    <color name="border">#DCDDE2</color>
+    <color name="border_strong">#C3C4CC</color>
+    <color name="danger">#A32D2D</color>
+    <color name="danger_border">#F09595</color>
+    <color name="danger_light">#FCEBEB</color>
+    <color name="green_light">#E1F5EE</color>
+    <color name="green_primary">#1D9E75</color>
+    <color name="green_text">#085041</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#646473</color>
+    <color name="text_tertiary">#9696A5</color>
+    <color name="warn">#BA7517</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">PrecoPerto</string>
+    <string name="bem_vindo">Bem-vindo ao PrecoPerto</string>
+    <string name="btn_criar_conta">Criar conta</string>
+    <string name="btn_entrar">Entrar</string>
+    <string name="btn_fazer_login">Fazer login</string>
+    <string name="btn_sair">Sair da conta</string>
+    <string name="btn_salvar">Salvar preço</string>
+    <string name="btn_visitante">Continuar como visitante</string>
+    <string name="busca_hint">Nome ou código de barras...</string>
+    <string name="fechar">✕ Fechar</string>
+    <string name="filtro_beneficio">Custo-benef.</string>
+    <string name="filtro_preco">Menor preço</string>
+    <string name="filtro_proximo">Mais próximo</string>
+    <string name="foto_opcional">Foto do produto (opcional)</string>
+    <string name="foto_trocar">Foto adicionada — toque para trocar</string>
+    <string name="hint_busca">Busque por nome ou escaneie o código de barras para ver preços próximos</string>
+    <string name="hint_cod">Digite ou escaneie</string>
+    <string name="hint_email">seu@email.com</string>
+    <string name="hint_marca">Ex: Itambé</string>
+    <string name="hint_nome">Seu nome</string>
+    <string name="hint_nome_cadastro">Seu nome (apenas para criar conta)</string>
+    <string name="hint_preco">0,00</string>
+    <string name="hint_produto">Ex: Leite integral 1L</string>
+    <string name="hint_quantidade">Ex: 1, 400, 1.5</string>
+    <string name="hint_senha">••••••••</string>
+    <string name="label_cod_barras">Código de barras</string>
+    <string name="label_email">E-mail</string>
+    <string name="label_forma_venda">Forma de venda</string>
+    <string name="label_marca">Marca (opcional)</string>
+    <string name="label_nome">Nome</string>
+    <string name="label_preco">Preço (R$)</string>
+    <string name="label_produto">Produto</string>
+    <string name="label_quantidade">Quantidade</string>
+    <string name="label_senha">Senha</string>
+    <string name="label_supermercado">Supermercado</string>
+    <string name="label_unidade">Unidade</string>
+    <string name="link_para_cadastro">Não tem conta? Criar conta</string>
+    <string name="link_para_login">Já tem conta? Fazer login</string>
+    <string name="login_aviso">Faça login para registrar preços</string>
+    <string name="login_sub">Faça login para registrar preços e ajudar a comunidade</string>
+    <string name="preco_salvo">Preço salvo com sucesso!</string>
+    <string name="produto_salvo">Produto salvo com sucesso!</string>
+    <string name="registrar_preco_produto">+ Registrar preço neste produto</string>
+    <string name="registros_feitos">Registros feitos por você</string>
+    <string name="scan">Scan</string>
+    <string name="scanner_instrucao">Aponte para o código de barras do produto</string>
+    <string name="subtitulo_cadastro">Cadastre-se para ajudar a comunidade</string>
+    <string name="subtitulo_login">Faça login para registrar preços</string>
+    <string name="tag_mais_proximo">Mais próximo</string>
+    <string name="tag_menor_preco">Menor preço</string>
+    <string name="titulo_cadastro">Criar sua conta</string>
+    <string name="titulo_login">Bem-vindo de volta</string>
+    <style name="Theme.PrecoPerto" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/green_primary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/bg_primary</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/accent</item>
+        <item name="android:navigationBarColor">@color/bg_primary</item>
+    </style>
+    <style name="Widget.PrecoPerto.Button.Danger" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/danger_light</item>
+        <item name="strokeColor">@color/danger_border</item>
+        <item name="android:textColor">@color/danger</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+    <style name="Widget.PrecoPerto.Button.Outline" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/accent</item>
+        <item name="android:textColor">@color/accent</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+    <style name="Widget.PrecoPerto.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/accent</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

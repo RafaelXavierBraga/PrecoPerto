@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.precoperto.app-mergeDebugResources-61:/values-watch-v21/values-watch-v21.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\R\\.gradle\\caches\\9.3.0\\transforms\\fbebec7f574a2ab9312f25104a179aaa\\workspace\\transformed\\appcompat-1.6.1\\res\\values-watch-v21\\values-watch-v21.xml",
+                    "from": {
+                        "startLines": "2,6,10",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,271,499",
+                        "endLines": "5,9,13",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "266,494,724"
+                    }
+                }
+            ]
+        }
+    ]
+}

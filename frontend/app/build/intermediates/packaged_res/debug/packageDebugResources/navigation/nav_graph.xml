@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/buscarFragment">
+
+    <fragment
+        android:id="@+id/buscarFragment"
+        android:name="com.precoperto.ui.buscar.BuscarFragment"
+        android:label="Buscar" />
+
+    <fragment
+        android:id="@+id/registrarFragment"
+        android:name="com.precoperto.ui.registrar.RegistrarFragment"
+        android:label="Registrar" />
+
+    <fragment
+        android:id="@+id/perfilFragment"
+        android:name="com.precoperto.ui.perfil.PerfilFragment"
+        android:label="Perfil" />
+		
+	<fragment
+		android:id="@+id/scannerFragment"
+		android:name="com.precoperto.ui.ScannerFragment"
+		android:label="Scanner" />
+
+</navigation>

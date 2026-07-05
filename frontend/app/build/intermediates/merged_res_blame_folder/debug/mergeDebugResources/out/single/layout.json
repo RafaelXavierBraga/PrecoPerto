@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.precoperto.app-mergeDebugResources-62:/layout/fragment_buscar.xml",
+        "source": "com.precoperto.app-main-65:/layout/fragment_buscar.xml"
+    },
+    {
+        "merged": "com.precoperto.app-mergeDebugResources-62:/layout/activity_main.xml",
+        "source": "com.precoperto.app-main-65:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.precoperto.app-mergeDebugResources-62:/layout/item_produto.xml",
+        "source": "com.precoperto.app-main-65:/layout/item_produto.xml"
+    },
+    {
+        "merged": "com.precoperto.app-mergeDebugResources-62:/layout/fragment_scanner.xml",
+        "source": "com.precoperto.app-main-65:/layout/fragment_scanner.xml"
+    },
+    {
+        "merged": "com.precoperto.app-mergeDebugResources-62:/layout/fragment_registrar.xml",
+        "source": "com.precoperto.app-main-65:/layout/fragment_registrar.xml"
+    },
+    {
+        "merged": "com.precoperto.app-mergeDebugResources-62:/layout/fragment_perfil.xml",
+        "source": "com.precoperto.app-main-65:/layout/fragment_perfil.xml"
+    }
+]

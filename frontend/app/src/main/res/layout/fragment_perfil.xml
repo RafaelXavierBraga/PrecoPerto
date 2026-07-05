@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_tertiary">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <LinearLayout android:id="@+id/layoutDeslogado"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:gravity="center"
+                android:paddingTop="20dp" android:paddingBottom="16dp">
+                <TextView android:layout_width="56dp" android:layout_height="56dp"
+                    android:background="@drawable/bg_profile_av" android:gravity="center"
+                    android:text="👤" android:textSize="24sp" android:layout_marginBottom="12dp"/>
+                <TextView android:id="@+id/tvTituloAuth"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/bem_vindo" android:textSize="17sp"
+                    android:textStyle="bold" android:textColor="@color/text_primary"
+                    android:layout_marginBottom="6dp"/>
+                <TextView android:id="@+id/tvSubtituloAuth"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/login_sub" android:textSize="13sp"
+                    android:textColor="@color/text_secondary" android:gravity="center"
+                    android:lineSpacingMultiplier="1.5"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@drawable/bg_card_normal"
+                android:padding="18dp" android:layout_marginBottom="12dp">
+
+                <LinearLayout android:id="@+id/containerNome"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:visibility="gone">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/label_nome" android:textSize="12sp"
+                        android:textStyle="bold" android:textColor="@color/text_secondary"
+                        android:layout_marginBottom="4dp"/>
+                    <EditText android:id="@+id/editNome"
+                        android:layout_width="match_parent" android:layout_height="44dp"
+                        android:background="@drawable/bg_input" android:hint="@string/hint_nome"
+                        android:textColorHint="@color/text_tertiary" android:textSize="14sp"
+                        android:paddingStart="14dp" android:paddingEnd="14dp"
+                        android:inputType="textPersonName" android:layout_marginBottom="12dp"/>
+                </LinearLayout>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/label_email" android:textSize="12sp"
+                    android:textStyle="bold" android:textColor="@color/text_secondary"
+                    android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/editEmail"
+                    android:layout_width="match_parent" android:layout_height="44dp"
+                    android:background="@drawable/bg_input" android:hint="@string/hint_email"
+                    android:textColorHint="@color/text_tertiary" android:textSize="14sp"
+                    android:paddingStart="14dp" android:paddingEnd="14dp"
+                    android:inputType="textEmailAddress" android:layout_marginBottom="12dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/label_senha" android:textSize="12sp"
+                    android:textStyle="bold" android:textColor="@color/text_secondary"
+                    android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/editSenha"
+                    android:layout_width="match_parent" android:layout_height="44dp"
+                    android:background="@drawable/bg_input" android:hint="@string/hint_senha"
+                    android:textColorHint="@color/text_tertiary" android:textSize="14sp"
+                    android:paddingStart="14dp" android:paddingEnd="14dp"
+                    android:inputType="textPassword"/>
+            </LinearLayout>
+
+            <TextView android:id="@+id/btnAcaoPrincipal"
+                android:layout_width="match_parent" android:layout_height="48dp"
+                android:text="@string/btn_entrar"
+                android:background="@drawable/bg_scan_btn"
+                android:textColor="@color/white" android:textSize="15sp"
+                android:textStyle="bold" android:gravity="center"
+                android:clickable="true" android:focusable="true"
+                android:layout_marginBottom="14dp"/>
+
+            <TextView android:id="@+id/btnAlternarModo"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/link_para_cadastro"
+                android:textColor="@color/blue_primary" android:textSize="13sp"
+                android:gravity="center"
+                android:clickable="true" android:focusable="true"
+                android:layout_marginBottom="14dp"/>
+
+            <TextView android:id="@+id/btnVisitante"
+                android:layout_width="match_parent" android:layout_height="44dp"
+                android:text="@string/btn_visitante"
+                android:background="@drawable/bg_card_normal"
+                android:textColor="@color/text_secondary" android:textSize="13sp"
+                android:gravity="center"
+                android:clickable="true" android:focusable="true"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/layoutLogado"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:visibility="gone">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="@drawable/bg_card_normal"
+                android:padding="18dp" android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+                <TextView android:id="@+id/tvAvatarGrande"
+                    android:layout_width="56dp" android:layout_height="56dp"
+                    android:background="@drawable/bg_profile_av" android:gravity="center"
+                    android:textSize="20sp" android:textStyle="bold"
+                    android:textColor="@color/white" android:layout_marginEnd="14dp"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:id="@+id/tvNomeUsuario"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textSize="16sp" android:textStyle="bold"
+                        android:textColor="@color/text_primary"/>
+                    <TextView android:id="@+id/tvEmailUsuario"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textSize="12sp" android:textColor="@color/text_secondary"
+                        android:layout_marginTop="3dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:background="@drawable/bg_card_normal"
+                android:padding="16dp" android:gravity="center_vertical"
+                android:layout_marginBottom="12dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="@string/registros_feitos"
+                    android:textSize="13sp" android:textColor="@color/text_secondary"/>
+                <TextView android:id="@+id/tvContadorRegistros"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textSize="22sp" android:textStyle="bold"
+                    android:textColor="@color/text_primary"/>
+            </LinearLayout>
+
+            <Button android:id="@+id/btnSair"
+                android:layout_width="match_parent" android:layout_height="46dp"
+                android:text="@string/btn_sair"
+                android:background="@drawable/bg_card_normal"
+                android:textColor="@color/danger" android:textSize="14sp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

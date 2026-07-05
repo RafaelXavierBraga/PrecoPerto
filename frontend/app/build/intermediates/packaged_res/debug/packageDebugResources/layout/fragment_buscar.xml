@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_tertiary"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="10dp">
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_input">
+
+            <EditText
+                android:id="@+id/editBusca"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="@string/busca_hint"
+                android:textColorHint="@color/text_tertiary"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:paddingStart="14dp"
+                android:paddingEnd="12dp"
+                android:background="@null"
+                android:inputType="text"
+                android:imeOptions="actionSearch"
+                android:singleLine="true"/>
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/btnScan"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:minWidth="64dp"
+            android:text="@string/scan"
+            android:textColor="@color/white"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:singleLine="true"
+            android:maxLines="1"
+            android:gravity="center"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:background="@drawable/bg_scan_btn"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Escanear código"/>
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginBottom="14dp">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView android:id="@+id/chipDistancia"
+                android:layout_width="wrap_content" android:layout_height="32dp"
+                android:text="@string/filtro_proximo" android:textSize="12sp"
+                android:textStyle="bold" android:textColor="@color/white"
+                android:background="@drawable/bg_chip_selected"
+                android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:gravity="center" android:layout_marginEnd="8dp"/>
+
+            <TextView android:id="@+id/chipPreco"
+                android:layout_width="wrap_content" android:layout_height="32dp"
+                android:text="@string/filtro_preco" android:textSize="12sp"
+                android:textStyle="bold" android:textColor="@color/text_secondary"
+                android:background="@drawable/bg_chip_normal"
+                android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:gravity="center" android:layout_marginEnd="8dp"/>
+
+            <TextView android:id="@+id/chipBeneficio"
+                android:layout_width="wrap_content" android:layout_height="32dp"
+                android:text="@string/filtro_beneficio" android:textSize="12sp"
+                android:textStyle="bold" android:textColor="@color/text_secondary"
+                android:background="@drawable/bg_chip_normal"
+                android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:gravity="center"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <TextView android:id="@+id/tvScanIndicator"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/bg_card_blue"
+        android:paddingStart="12dp" android:paddingEnd="12dp"
+        android:paddingTop="8dp" android:paddingBottom="8dp"
+        android:textSize="12sp" android:textColor="@color/blue_text"
+        android:layout_marginBottom="10dp" android:visibility="gone"/>
+
+    <LinearLayout android:id="@+id/layoutHint"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center" android:paddingTop="48dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🛒" android:textSize="36sp" android:layout_marginBottom="12dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/hint_busca" android:textSize="13sp"
+            android:textColor="@color/text_secondary" android:gravity="center"
+            android:lineSpacingMultiplier="1.6"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerResultados"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:clipToPadding="false"/>
+</LinearLayout>

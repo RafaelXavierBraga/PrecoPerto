@@ -1,0 +1,162 @@
+[
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_avatar.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\layout_fragment_registrar.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\layout\\fragment_registrar.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\layout_fragment_buscar.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\layout\\fragment_buscar.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_toast_success.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_toast_success.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_ic_produto_placeholder.png.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\ic_produto_placeholder.png"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "com.precoperto.app-debug-63:/navigation_nav_graph.xml.flat",
+        "source": "com.precoperto.app-main-65:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_chip_normal.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_chip_normal.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_tag_blue.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_tag_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_hint_icon.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_hint_icon.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\layout_fragment_perfil.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\layout\\fragment_perfil.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_mkt_icon.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_mkt_icon.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_loc_pill.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_loc_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_card_blue.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_card_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_card_normal.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_card_normal.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_scan_btn.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_scan_btn.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_tag_green.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_tag_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_card_green.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_card_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_gps_pill.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_gps_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_eco_pill.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_eco_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\layout_fragment_scanner.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\layout\\fragment_scanner.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\navigation_nav_graph.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\navigation\\nav_graph.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_profile_av.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_profile_av.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\color_bottom_nav_color.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\color\\bottom_nav_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\layout_item_produto.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\layout\\item_produto.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_chip_selected.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_chip_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_upload_zone.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_upload_zone.xml"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-debug-63:\\drawable_bg_scanner_frame.xml.flat",
+        "source": "C:\\Users\\R\\.gradle\\daemon\\9.3.0\\com.precoperto.app-main-65:\\drawable\\bg_scanner_frame.xml"
+    }
+]
